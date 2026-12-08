@@ -115,4 +115,4 @@ R packages: `DBI`, `RSQLite`, `dplyr`, `ggplot2`, `scales`.
 
 ---
 
-**Vence N'tcha** · M.S. Data Analytics candidate, Indiana Wesleyan University · [letsgovence.com](https://letsgovence.com)
+**Vence N'tcha** · MBA candidate, Data Analytics Specialization, Indiana Wesleyan University · [letsgovence.com](https://letsgovence.com)

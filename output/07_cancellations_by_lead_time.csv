@@ -1,0 +1,6 @@
+booked_ahead,sort_key,lessons_booked,cancel_rate_pct,no_show_rate_pct
+0-1 days,0,589,10.0,1.9
+2-3 days,2,349,1.7,2.3
+4-7 days,4,423,5.2,3.3
+8-13 days,8,227,4.4,3.5
+14+ days,14,63,4.8,1.6

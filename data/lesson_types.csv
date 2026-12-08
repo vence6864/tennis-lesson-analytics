@@ -1,0 +1,6 @@
+lesson_type,minutes,price,max_players
+Private 60,60,110,1
+Private 30,30,60,1
+Semi-Private,60,140,2
+Adult Clinic,90,45,8
+Junior Clinic,60,35,10

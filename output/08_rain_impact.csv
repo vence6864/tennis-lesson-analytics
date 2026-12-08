@@ -1,0 +1,3 @@
+day_type,days,lessons_booked,cancel_rate_pct,revenue_cancelled
+Normal day,78,1651,6.1,14555.0
+Rain-risk day,6,131,44.3,8810.0

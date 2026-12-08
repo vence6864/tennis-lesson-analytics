@@ -1,0 +1,5 @@
+coach_name,role,hours_taught,hours_available,utilization_pct,revenue,revenue_rank
+Coach D,Junior Instructor,334.0,360.0,92.8,56835.0,2
+Coach C,Assistant Pro,422.0,456.0,92.5,60315.0,1
+Coach A,Head Pro,437.0,480.0,90.9,51925.0,4
+Coach B,Assistant Pro,399.0,456.0,87.4,55335.0,3

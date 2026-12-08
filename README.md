@@ -41,7 +41,26 @@ Six rain-risk days had a **44%** cancellation rate and cost **$8,810**, about 30
 ![Weekly revenue](figures/04_weekly_revenue.png)
 
 ---
+## Data and methods
 
+The dataset is simulated with `scripts/generate_data.py` (random seed 2026), so anyone can rebuild the exact same data and results. The assumptions below are based on how a seasonal private-club lesson program typically runs.
+
+| Assumption | Value used |
+| --- | --- |
+| Season | June 8 to August 30, 2026 (12 weeks), 6 courts |
+| Coaches | 4, available 30 to 40 hours per week |
+| Prices | Private 60 min $110, Private 30 min $60, Semi-private $140, Adult clinic $45 per player, Junior clinic $35 per player |
+| Members | 420, from juniors to seniors aged 70+ |
+| Demand | About 23 lessons a day; busiest in July, slower after August 20; morning and late-afternoon peaks; less midday play in July heat |
+| Cancellations | 5% base rate, higher for same-day or next-day bookings, much higher on rain days (about 1 day in 11) |
+
+### Limitations
+
+- The patterns in the results come from these assumptions. The project shows that the SQL and R workflow can find and measure these patterns. It is not evidence about any real club.
+- Prices and demand vary by club and region.
+- Weather is a simple yes-or-no rain flag, not real forecast data.
+
+The next step is to run the same pipeline on an anonymized export of real booking data.
 ## Recommendations
 
 1. **Fill midday with lower-priced group formats.** Add a noon junior clinic block or a midday cardio-tennis clinic. Coaches are already at 87% to 93% utilization, so new demand should go to empty hours, not peak hours.
